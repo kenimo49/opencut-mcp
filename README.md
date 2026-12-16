@@ -6,6 +6,9 @@ in a Playwright-controlled browser.
 
 **Status**: PoC for a kenimoto.dev article series.
 
+- Product page: [kenimoto.dev/products/opencut-mcp](https://kenimoto.dev/products/opencut-mcp/)
+- Write-up: [OpenCut MCP: Drive a Video Editor from Claude Code (4 Traps)](https://kenimoto.dev/blog/opencut-classic-mcp-4-traps-editor-core-fork/) ([日本語](https://kenimoto.dev/ja/blog/opencut-classic-mcp-4-traps-editor-core-fork/))
+
 ## Runs against a fork, not upstream
 
 This server does **not** target [`opencut-app/opencut-classic`](https://github.com/opencut-app/opencut-classic)
